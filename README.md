@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# Back-To-Gold: İtibari Para Çıkmazı ve Altına Dönüş Tezi
 
 > *"Kağıt para eninde sonunda içsel değerine, yani sıfıra geri döner."* — Voltaire
